@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T12:24:17.943292+00:00",
+  "generated_at_utc": "2026-11-30T14:14:33.226556+00:00",
   "policy": "CT-only and CMCC-only address space; all overlap omitted",
   "sources": {
     "ct_file": "chinanet.txt",
