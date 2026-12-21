@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-20T09:40:30.844337+00:00",
+  "generated_at_utc": "2026-12-21T11:02:59.058325+00:00",
   "policy": "CT-only and CMCC-only address space; all overlap omitted",
   "sources": {
     "ct_file": "chinanet.txt",
     "cmcc_file": "cmcc.txt",
-    "ct_raw_entries": 2575,
-    "cmcc_raw_entries": 986,
-    "ct_collapsed_prefixes": 2575,
-    "cmcc_collapsed_prefixes": 986
+    "ct_raw_entries": 2573,
+    "cmcc_raw_entries": 982,
+    "ct_collapsed_prefixes": 2573,
+    "cmcc_collapsed_prefixes": 982
   },
   "results": {
-    "overlap_prefixes": 260,
-    "overlap_addresses": 487936,
-    "ct_only_prefixes": 2446,
-    "ct_only_addresses": 131455744,
-    "cmcc_only_prefixes": 864,
-    "cmcc_only_addresses": 41284864,
+    "overlap_prefixes": 261,
+    "overlap_addresses": 488192,
+    "ct_only_prefixes": 2443,
+    "ct_only_addresses": 131407104,
+    "cmcc_only_prefixes": 863,
+    "cmcc_only_addresses": 41278976,
     "final_lists_disjoint": true
   },
   "output": {
     "file": "ros-dpbr-CT-CMCC.rsc",
-    "bytes": 136691,
-    "sha256": "57f7493a2369f7dd48af3a519dab0a98de474fd990251cfa4c23efec849cca7a"
+    "bytes": 136539,
+    "sha256": "8fb87981a427985a6db30d81f6ec7b0c35207742291774ca44b7229b9f38637b"
   }
 }
