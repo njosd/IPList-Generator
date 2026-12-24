@@ -279,7 +279,6 @@ add list=dpbr-CT address=59.107.64.0/18
 add list=dpbr-CT address=59.108.0.0/16
 add list=dpbr-CT address=59.151.34.0/24
 add list=dpbr-CT address=59.151.40.0/23
-add list=dpbr-CT address=59.151.44.0/24
 add list=dpbr-CT address=59.151.46.0/24
 add list=dpbr-CT address=59.151.48.0/24
 add list=dpbr-CT address=59.151.54.0/23
@@ -2422,6 +2421,7 @@ add list=dpbr-CMCC address=43.248.101.0/24
 add list=dpbr-CMCC address=43.248.117.0/24
 add list=dpbr-CMCC address=43.248.130.0/24
 add list=dpbr-CMCC address=43.248.132.0/24
+add list=dpbr-CMCC address=43.248.134.0/23
 add list=dpbr-CMCC address=43.248.136.0/23
 add list=dpbr-CMCC address=43.248.138.0/24
 add list=dpbr-CMCC address=43.248.143.0/24
@@ -2887,7 +2887,7 @@ add list=dpbr-CMCC address=122.72.38.0/24
 add list=dpbr-CMCC address=122.72.57.0/24
 add list=dpbr-CMCC address=122.72.112.0/24
 add list=dpbr-CMCC address=122.94.0.0/16
-add list=dpbr-CMCC address=123.49.194.0/24
+add list=dpbr-CMCC address=123.49.194.0/23
 add list=dpbr-CMCC address=123.49.231.0/24
 add list=dpbr-CMCC address=123.58.0.0/20
 add list=dpbr-CMCC address=123.58.18.0/24
