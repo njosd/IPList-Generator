@@ -46,7 +46,6 @@ add list=dpbr-CT-TEST address=17.188.210.0/23
 add list=dpbr-CT-TEST address=17.188.214.0/24
 add list=dpbr-CT-TEST address=27.0.132.0/22
 add list=dpbr-CT-TEST address=27.0.204.0/22
-add list=dpbr-CT-TEST address=27.0.208.0/21
 add list=dpbr-CT-TEST address=27.16.0.0/12
 add list=dpbr-CT-TEST address=27.109.124.0/22
 add list=dpbr-CT-TEST address=27.128.0.0/15
@@ -150,7 +149,6 @@ add list=dpbr-CT-TEST address=43.240.194.0/23
 add list=dpbr-CT-TEST address=43.240.196.0/22
 add list=dpbr-CT-TEST address=43.240.202.0/24
 add list=dpbr-CT-TEST address=43.240.216.0/21
-add list=dpbr-CT-TEST address=43.241.51.0/24
 add list=dpbr-CT-TEST address=43.241.180.0/22
 add list=dpbr-CT-TEST address=43.242.72.0/22
 add list=dpbr-CT-TEST address=43.242.192.0/21
@@ -242,7 +240,6 @@ add list=dpbr-CT-TEST address=49.221.26.0/23
 add list=dpbr-CT-TEST address=49.221.64.0/19
 add list=dpbr-CT-TEST address=49.221.128.0/19
 add list=dpbr-CT-TEST address=49.239.192.0/18
-add list=dpbr-CT-TEST address=52.130.93.0/24
 add list=dpbr-CT-TEST address=58.24.0.0/15
 add list=dpbr-CT-TEST address=58.30.0.0/19
 add list=dpbr-CT-TEST address=58.30.64.0/18
@@ -259,7 +256,6 @@ add list=dpbr-CT-TEST address=58.67.224.0/19
 add list=dpbr-CT-TEST address=58.68.236.0/24
 add list=dpbr-CT-TEST address=58.68.247.0/24
 add list=dpbr-CT-TEST address=58.82.0.0/22
-add list=dpbr-CT-TEST address=58.83.254.0/24
 add list=dpbr-CT-TEST address=58.99.254.0/23
 add list=dpbr-CT-TEST address=58.101.0.0/19
 add list=dpbr-CT-TEST address=58.101.254.0/23
@@ -686,7 +682,6 @@ add list=dpbr-CT-TEST address=103.203.96.0/22
 add list=dpbr-CT-TEST address=103.203.140.0/22
 add list=dpbr-CT-TEST address=103.205.4.0/22
 add list=dpbr-CT-TEST address=103.205.188.0/22
-add list=dpbr-CT-TEST address=103.208.48.0/22
 add list=dpbr-CT-TEST address=103.209.112.0/22
 add list=dpbr-CT-TEST address=103.210.170.0/24
 add list=dpbr-CT-TEST address=103.211.44.0/22
@@ -1265,7 +1260,6 @@ add list=dpbr-CT-TEST address=120.92.192.0/19
 add list=dpbr-CT-TEST address=120.92.224.0/20
 add list=dpbr-CT-TEST address=120.131.0.0/20
 add list=dpbr-CT-TEST address=120.132.112.0/24
-add list=dpbr-CT-TEST address=120.132.132.0/24
 add list=dpbr-CT-TEST address=120.132.146.0/24
 add list=dpbr-CT-TEST address=120.132.177.0/24
 add list=dpbr-CT-TEST address=120.132.224.0/23
@@ -1275,7 +1269,6 @@ add list=dpbr-CT-TEST address=120.133.31.0/24
 add list=dpbr-CT-TEST address=120.133.144.0/22
 add list=dpbr-CT-TEST address=120.133.236.0/22
 add list=dpbr-CT-TEST address=120.133.240.0/20
-add list=dpbr-CT-TEST address=120.135.0.0/24
 add list=dpbr-CT-TEST address=120.136.16.0/22
 add list=dpbr-CT-TEST address=120.136.20.0/23
 add list=dpbr-CT-TEST address=120.136.23.0/24
@@ -2473,12 +2466,7 @@ add list=dpbr-CMCC-TEST address=58.83.32.0/19
 add list=dpbr-CMCC-TEST address=58.83.64.0/18
 add list=dpbr-CMCC-TEST address=58.83.160.0/23
 add list=dpbr-CMCC-TEST address=58.83.176.0/23
-add list=dpbr-CMCC-TEST address=58.83.192.0/19
-add list=dpbr-CMCC-TEST address=58.83.224.0/20
-add list=dpbr-CMCC-TEST address=58.83.240.0/21
-add list=dpbr-CMCC-TEST address=58.83.248.0/22
-add list=dpbr-CMCC-TEST address=58.83.252.0/23
-add list=dpbr-CMCC-TEST address=58.83.255.0/24
+add list=dpbr-CMCC-TEST address=58.83.192.0/18
 add list=dpbr-CMCC-TEST address=59.151.0.0/20
 add list=dpbr-CMCC-TEST address=59.151.16.0/23
 add list=dpbr-CMCC-TEST address=59.151.20.0/22
@@ -2845,9 +2833,7 @@ add list=dpbr-CMCC-TEST address=120.131.88.0/21
 add list=dpbr-CMCC-TEST address=120.131.124.0/22
 add list=dpbr-CMCC-TEST address=120.132.116.0/24
 add list=dpbr-CMCC-TEST address=120.132.120.0/21
-add list=dpbr-CMCC-TEST address=120.132.128.0/22
-add list=dpbr-CMCC-TEST address=120.132.133.0/24
-add list=dpbr-CMCC-TEST address=120.132.134.0/23
+add list=dpbr-CMCC-TEST address=120.132.128.0/21
 add list=dpbr-CMCC-TEST address=120.132.140.0/22
 add list=dpbr-CMCC-TEST address=120.132.144.0/23
 add list=dpbr-CMCC-TEST address=120.132.147.0/24
